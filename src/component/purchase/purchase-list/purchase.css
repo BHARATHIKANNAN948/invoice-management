@@ -1,0 +1,22 @@
+.round-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.add-btn {
+  background: #198754;
+  color: white;
+}
+
+.remove-btn {
+  background: #dc3545;
+  color: white;
+}

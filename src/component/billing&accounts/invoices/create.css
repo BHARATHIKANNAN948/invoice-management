@@ -1,0 +1,53 @@
+.icon-btn {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.icon-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.icon-add {
+    background: #E7F3FF;
+    color: #1D6EFF;
+}
+
+.icon-remove {
+    background: #FFE7E7;
+    color: #D40000;
+}
+
+.icon-disabled {
+    background: #f2f2f2;
+    /* color: #c4c4c4; */
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.icon-container {
+    width: 7% !important;
+    gap: 6px !important;
+    padding: 0 !important;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+    .icon-container {
+        width: 100% !important;
+        gap: 10px !important;
+        display: flex !important;
+        justify-content: center !important;
+    }
+
+    .icon-btn {
+        width: 32px !important;
+        height: 32px !important;
+    }
+}

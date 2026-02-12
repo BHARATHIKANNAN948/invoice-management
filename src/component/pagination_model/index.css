@@ -1,0 +1,49 @@
+.modern-pagination {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 12px;
+  float: inline-end;
+}
+ 
+.modern-page-button {
+  min-width: 35px;
+  height: 35px;
+  padding: 0;
+  border: none;
+  background-color: white;
+  border-radius:50%;
+  border: 1px solid #d0d0d0;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+ 
+.modern-page-button:hover:not(:disabled):not(.active) {
+  background-color:#8dc640;
+  color: white;
+  border-color: #8dc640;
+}
+ 
+.modern-page-button.active {
+  background-color: #8dc640;;
+  color: white;
+  border-color: #8dc640;
+  font-weight: 600;
+}
+ 
+.modern-page-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+ 
+.modern-page-button.dots {
+  cursor: default;
+  background-color: transparent;
+  border: none;
+  color: #888;
+}

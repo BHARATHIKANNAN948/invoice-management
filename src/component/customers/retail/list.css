@@ -1,0 +1,83 @@
+.containerz {
+    justify-content: flex-end;
+    display: flex;
+}
+ 
+.heading-wrapper {
+  /* overflow: hidden; */
+  height: 50px;
+  /* margin-left: 10px; */
+ 
+}
+ 
+.heading-text {
+  display: inline-block;
+  transition: transform 0.8s ease, opacity 0.4s ease;
+}
+ 
+.slide-in {
+  transform: translateX(10px);
+  opacity: 1;
+  margin-left: -10px
+}
+ 
+.slide-out {
+  transform: translateX(-20px);
+  opacity: 1;
+  margin-left: 20px;
+}
+
+.toggle-wrapper {
+  display: inline-block;
+}
+ 
+.toggle-wrapper input {
+  display: none;
+}
+ 
+.toggle {
+  position: relative;
+  width: 140px;
+  height: 38px;
+  background: #eaf1ff;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: sans-serif;
+  cursor: pointer;
+  overflow: hidden;
+}
+ 
+.toggle-left,
+.toggle-right {
+  width: 50%;
+  text-align: center;
+  z-index: 2;
+  font-size: 13px;
+  font-weight: 520;
+  color: #333;
+}
+ 
+.toggle-slider {
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  background: #1e4db7;
+  border-radius: 20px;
+  left: 0;
+  transition: all 0.35s ease;
+  z-index: 1;
+}
+ 
+.toggle-wrapper input:checked + .toggle .toggle-slider {
+  left: 50%;
+}
+ 
+.toggle-wrapper input:checked + .toggle .toggle-right {
+  color: #fff;
+}
+ 
+.toggle-wrapper input:not(:checked) + .toggle .toggle-left {
+  color: #fff;
+}

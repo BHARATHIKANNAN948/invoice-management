@@ -1,0 +1,150 @@
+.import-upload-box {
+  width: 100%;
+  height: 100%;
+  border: 2px dashed #1e4db7;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px;
+}
+
+.import-upload-icon {
+  font-size: 25px;
+}
+
+.import-browse-btn {
+  display: inline-block;
+  background: #1e4db7;
+  color: #fff;
+  padding: 6px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.import-drop-text {
+  margin-top: 5px;
+  font-size: 13px;
+  color: #666;
+}
+
+.import-support-text {
+  font-size: 12px;
+  color: #999;
+}
+
+.import-file-list {
+  width: 350px;
+}
+
+.import-file-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.import-delete-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: red;
+}
+
+.productImg {
+  width: 40px;
+  height: 45px;
+  border-radius: 5px;
+  /* box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px; */
+}
+
+.productimg-upload-box {
+  width: 100%;
+  height: 300px;
+  border: 2px dashed #1e4db7;
+  border-radius: 10px;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.productget-img {
+  width: 230px;
+  height: 140px;
+  /* box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+    padding: 10px; */
+  border-radius: 5px;
+}
+
+.vendor-login-icon img {
+  width: 150px;
+  height: 126px;
+  border-radius: 5px;
+  margin: 10px 10px 30px;
+}
+
+/*  */
+
+.icon-btn {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+
+.icon-btn i {
+  padding: 6px;
+}
+
+/* View (Eye) */
+.icon-view {
+  color: #1e68d8;
+}
+
+.icon-view:hover {
+  background-color: #c2daff;
+}
+
+/* Edit */
+.icon-edit {
+  color: #0b8107;
+}
+
+.icon-edit:hover {
+  background-color: #cdeed0;
+}
+
+/* Delete */
+.icon-delete {
+  color: #df0c0c;
+}
+
+.icon-delete:hover {
+  background-color: #ffd6d6;
+}
+
+.instock-status {
+  color: green;
+  background-color: #bfffbd;
+  border-radius: 15px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.outofstack-status {
+  color: red;
+  background-color: rgb(250, 196, 196);
+  border-radius: 15px;
+  font-size: 13px;
+   font-weight: 500;
+}
+
+/* .instock-status::before {
+  content: "●";
+  color: green;
+  font-size: 14px;
+  margin-right: 6px;
+} */

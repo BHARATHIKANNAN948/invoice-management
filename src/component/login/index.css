@@ -1,0 +1,19 @@
+.password-input-wrapper .toggle-password {
+    right: 10px;
+    font-size: 12px;
+  }
+  .password-input-wrapper {
+  position: relative;
+}
+ 
+.pagination-design {
+  display: flex;
+  justify-content: flex-end;
+}
+ 
+.required-star::after {
+  content: ' *';
+  color: red;
+  font-size: 16px;
+  margin-left: 2px;
+}
